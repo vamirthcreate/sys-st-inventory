@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sys/ST-Inventory</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="header-left">
+                <h1>Sys/ST-Inventory</h1>
+                <span class="user-info" id="userInfo" style="display: none;">Logged in as: <strong id="loggedInUser"></strong></span>
+            </div>
+            <div class="header-right">
+                <button id="pocLoginBtn" class="btn-primary">Inventory POC Login</button>
+                <button id="addTeamBtn" class="btn-primary" style="display: none;">+ Add Team</button>
+                <button id="logoutBtn" class="btn-logout" style="display: none;">Logout</button>
+            </div>
+        </header>
+        
+        <div id="teamsContainer" class="teams-container"></div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

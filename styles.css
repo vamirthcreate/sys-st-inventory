@@ -1,0 +1,219 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+    background: #f5f5f5;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.header-left {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.header-right {
+    display: flex;
+    gap: 10px;
+}
+
+h1 {
+    color: #333;
+}
+
+.user-info {
+    font-size: 13px;
+    color: #666;
+}
+
+.user-info strong {
+    color: #007bff;
+}
+
+.btn-primary {
+    background: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.btn-primary:hover {
+    background: #0056b3;
+}
+
+.btn-logout {
+    background: #dc3545;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.btn-logout:hover {
+    background: #c82333;
+}
+
+.teams-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
+    gap: 20px;
+}
+
+.team-card {
+    background: white;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.team-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #f0f0f0;
+}
+
+.team-name {
+    font-size: 20px;
+    font-weight: 600;
+    color: #333;
+}
+
+.team-stats {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.stat {
+    padding: 8px 12px;
+    border-radius: 5px;
+    font-size: 13px;
+}
+
+.stat.working {
+    background: #d4edda;
+    color: #155724;
+}
+
+.stat.not-working {
+    background: #f8d7da;
+    color: #721c24;
+}
+
+.devices-list {
+    margin-top: 15px;
+}
+
+.device-item {
+    padding: 12px;
+    margin-bottom: 8px;
+    border-radius: 5px;
+    border-left: 4px solid;
+}
+
+.device-item.working {
+    background: #f0f9f4;
+    border-color: #28a745;
+}
+
+.device-item.not-working {
+    background: #fff5f5;
+    border-color: #dc3545;
+}
+
+.device-header-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.device-name {
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.device-variant {
+    display: inline-block;
+    padding: 2px 8px;
+    background: #6c757d;
+    color: white;
+    border-radius: 3px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.device-dsn {
+    font-size: 12px;
+    color: #666;
+    font-family: monospace;
+    margin-bottom: 4px;
+}
+
+.device-resource {
+    font-size: 12px;
+    color: #495057;
+    font-weight: 500;
+}
+
+.device-status {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 3px;
+    font-size: 11px;
+}
+
+.device-status.working {
+    background: #28a745;
+    color: white;
+}
+
+.device-status.not-working {
+    background: #dc3545;
+    color: white;
+}
+
+.btn-add-device {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    background: #f8f9fa;
+    border: 2px dashed #dee2e6;
+    border-radius: 5px;
+    cursor: pointer;
+    color: #6c757d;
+}
+
+.btn-add-device:hover {
+    background: #e9ecef;
+}
